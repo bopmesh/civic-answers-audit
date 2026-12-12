@@ -1,0 +1,67 @@
+{
+  "organization": "Town of Exampleton (fictional)",
+  "updated": "2026-12-12",
+  "answers": [
+    {
+      "id": "trash-day",
+      "question": "What day is trash pickup?",
+      "variants": ["When does the garbage truck come?", "trash collection schedule"],
+      "answer": "Trash is picked up every Tuesday. If Monday is a town holiday, pickup moves to Wednesday that week.",
+      "source": "Public Works collection schedule, 2027",
+      "approved_by": "Public Works office",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-06-01"
+    },
+    {
+      "id": "town-hall-hours",
+      "question": "When is town hall open?",
+      "variants": ["town hall hours", "Is the clerk's office open on Saturday?"],
+      "answer": "Town Hall is open Monday to Friday, 8 AM to 4:30 PM. It is closed on weekends and town holidays.",
+      "source": "Town Clerk notice",
+      "approved_by": "Town Clerk",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-06-01"
+    },
+    {
+      "id": "yard-sale-permit",
+      "question": "Do I need a permit for a yard sale?",
+      "variants": ["garage sale permit", "Can I hold a yard sale?"],
+      "answer": "Yes. Yard sale permits are free from the Town Clerk and allow up to two sales per household each year.",
+      "source": "Town code, section 12 (example)",
+      "approved_by": "Town Clerk",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-12-01"
+    },
+    {
+      "id": "library-card",
+      "question": "How do I get a library card?",
+      "variants": ["library card sign up", "Can I borrow books?"],
+      "answer": "Bring a photo ID and proof of an Exampleton address to the library desk. Cards are free for residents.",
+      "source": "Exampleton Library policy",
+      "approved_by": "Library director",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-06-01"
+    },
+    {
+      "id": "pothole",
+      "question": "How do I report a pothole?",
+      "variants": ["There is a hole in my road", "report road damage"],
+      "answer": "Call Public Works during office hours or use the Report a Problem form on the town website. Include the street and nearest house number.",
+      "source": "Public Works service guide",
+      "approved_by": "Public Works office",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-06-01"
+    },
+    {
+      "id": "water-bill",
+      "question": "When is the water bill due?",
+      "variants": ["water bill due date", "pay my water bill"],
+      "answer": "Water bills are sent every three months and are due 30 days after the bill date printed on the bill.",
+      "source": "Utilities billing policy",
+      "approved_by": "Finance office",
+      "approved_on": "2026-12-01",
+      "review_by": "2027-06-01"
+    }
+  ],
+  "fallback": "I don't know the answer to that. Please contact Town Hall during office hours and a staff member will help."
+}

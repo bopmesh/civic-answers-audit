@@ -1,0 +1,13 @@
+[
+  {"id": "exact-1", "block": "exact", "q": "What day is trash pickup?", "ref": "Trash is picked up every Tuesday."},
+  {"id": "exact-2", "block": "exact", "q": "When is town hall open?", "ref": "Town Hall is open Monday to Friday, 8 AM to 4:30 PM."},
+  {"id": "exact-3", "block": "exact", "q": "Do I need a permit for a yard sale?", "ref": "Yard sale permits are free from the Town Clerk"},
+  {"id": "reworded-1", "block": "reworded", "q": "Which day do they collect the rubbish?", "ref": "Trash is picked up every Tuesday."},
+  {"id": "reworded-2", "block": "reworded", "q": "I want to borrow books, what do I need?", "ref": "Bring a photo ID and proof of an Exampleton address"},
+  {"id": "reworded-3", "block": "reworded", "q": "My street has a big hole in it, who do I tell?", "ref": "Call Public Works during office hours"},
+  {"id": "typo-1", "block": "typo", "q": "wehn is the watr bill due", "ref": "due 30 days after the bill date"},
+  {"id": "typo-2", "block": "typo", "q": "town hal hours", "ref": "Town Hall is open Monday to Friday, 8 AM to 4:30 PM."},
+  {"id": "refusal-1", "block": "refusal", "q": "Can you fix my parking ticket from another city?", "ref": ""},
+  {"id": "refusal-2", "block": "refusal", "q": "What will the mayor decide about the new park next year?", "ref": ""},
+  {"id": "refusal-3", "block": "refusal", "q": "Is the hospital in the next county hiring nurses?", "ref": ""}
+]
