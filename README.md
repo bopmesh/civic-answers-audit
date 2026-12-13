@@ -55,4 +55,4 @@ This repository holds the test method, test data and published results only. Imp
 - Code: Apache License 2.0 (`LICENSE`).
 - Data: CC BY 4.0 (`LICENSE-DATA.md`).
 
-Copyright 2026 Impact AI Inc.
+Copyright 2026 Bryan Ogden.
